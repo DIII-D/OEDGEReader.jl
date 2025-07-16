@@ -1,9 +1,19 @@
 name = "OEDGEReader"
 uuid = "8fe28454-05f1-4be2-bee3-5d3d1ce94f7c"
-authors = ["Jerome Guterl"]
 version = "1.0.0-DEV"
+authors = ["Jerome Guterl"]
+
+[deps]
+HDF5 = "f67ccb44-e63f-5c2f-98bd-6dc0ccc4ba2f"
+OffsetArrays = "6fe1bfb0-de20-5000-8ca7-80f57d26f881"
+ScatteredInterpolation = "3f865c0f-6dca-5f4d-999b-29fe1e7e3c92"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
 
 [compat]
+HDF5 = "0.17.2"
+OffsetArrays = "1.17.0"
+ScatteredInterpolation = "0.3.6"
+Statistics = "1.11.1"
 julia = "1.12"
 
 [extras]
