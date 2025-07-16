@@ -1,0 +1,10 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.12.0-rc1"
+manifest_format = "2.0"
+project_hash = "14aeaf867439ec14801678bf2cbd57db20d893f9"
+
+[[deps.OEDGEReader]]
+path = "."
+uuid = "8fe28454-05f1-4be2-bee3-5d3d1ce94f7c"
+version = "1.0.0-DEV"

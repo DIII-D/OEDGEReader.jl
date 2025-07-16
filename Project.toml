@@ -1,0 +1,13 @@
+name = "OEDGEReader"
+uuid = "8fe28454-05f1-4be2-bee3-5d3d1ce94f7c"
+authors = ["Jerome Guterl"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.12"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

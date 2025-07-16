@@ -1,0 +1,6 @@
+[deps]
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+OEDGEReader = "8fe28454-05f1-4be2-bee3-5d3d1ce94f7c"
+
+[sources]
+OEDGEReader = {path = ".."}
